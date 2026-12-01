@@ -1,0 +1,161 @@
+# PROJECT STRUCTURE PROMPT — QURAN ACADEMY MANAGEMENT SYSTEM
+
+## Your Role
+Act as a Senior Next.js Architect and Full-Stack Software Engineer.
+
+I have initialized a new project named:
+
+`quran-academy-management-system`
+
+Technology:
+- Next.js (App Router)
+- TypeScript
+- React
+- Tailwind CSS
+- ESLint
+
+## 1. Project Objective
+
+We are building a professional, scalable International Online Quran Academy Management Platform.
+
+The academy will serve:
+- Children and adults.
+- Students from USA, UK, Canada and other countries.
+- English and Urdu-speaking students.
+- In-house and approved external Quran teachers.
+
+Teaching model: One-to-one online classes.
+
+Trial model: Free trial classes.
+
+## 2. Your Task
+
+First, carefully inspect the existing project and its configuration.
+
+Create a clean, scalable and professional folder structure suitable for a production-level application.
+
+Do not start implementing the actual website or business functionality yet.
+
+## 3. Required Architecture
+
+Organize the application into these major areas:
+
+### Public Website
+- Home
+- About
+- Courses
+- Teachers
+- Pricing
+- Free Trial Booking
+- Contact
+- FAQ
+- Policies
+
+### Authentication
+- Login
+- Registration
+- Forgot Password
+- Email Verification
+- Password Reset
+
+### Dashboards
+- Owner Dashboard
+- Admin Dashboard
+- Teacher Dashboard
+- Student Dashboard
+- Parent Dashboard
+- Finance Dashboard
+
+### Core Business Modules
+- Authentication and Authorization
+- User Management
+- Role and Permissions
+- Student Management
+- Parent and Guardian Management
+- Teacher Management
+- Teacher Applications and Verification
+- Course Management
+- Curriculum Management
+- Admissions and CRM
+- Trial Class Management
+- Enrollment Management
+- Scheduling and Availability
+- Class Management
+- Attendance Management
+- Academic Assessments
+- Student Progress Tracking
+- Homework Management
+- Subscription Management
+- Payments and Invoices
+- Teacher Payroll
+- Notifications
+- Support Tickets
+- Reports and Analytics
+- Audit Logs
+- Academy Settings
+
+## 4. Suggested Folder Organization
+
+Use a modular architecture with:
+
+- `src/app/` for App Router pages and layouts.
+- `src/components/` for reusable UI components.
+- `src/features/` for business modules.
+- `src/lib/` for shared utilities and integrations.
+- `src/hooks/` for reusable React hooks.
+- `src/types/` for TypeScript definitions.
+- `src/config/` for application configuration.
+- `src/constants/` for shared constants.
+- `src/styles/` for global styles.
+- `src/providers/` for application providers.
+- `src/validations/` for shared validation schemas.
+
+Keep route-specific pages and layouts inside their appropriate App Router locations.
+
+Organize each business feature into appropriate folders such as components, services, types, schemas and hooks only where needed.
+
+## 5. Architecture Requirements
+
+1. Follow clean code and separation of concerns.
+2. Use TypeScript strictly.
+3. Design for future MongoDB integration.
+4. Keep authentication and role-based permissions separate.
+5. Prepare the architecture for secure server-side operations.
+6. Support multiple user roles without duplicating business logic.
+7. Use reusable components.
+8. Keep public website and dashboards logically separated.
+9. Avoid unnecessary dependencies.
+10. Keep the architecture scalable and maintainable.
+
+## 6. Important Restrictions
+
+- Do not delete existing project files unnecessarily.
+- Do not damage or overwrite Next.js configuration.
+- Do not install unnecessary packages.
+- Do not implement dummy authentication.
+- Do not create fake APIs or fake business functionality.
+- Do not build dashboard pages yet.
+- Do not change the existing package configuration without a clear reason.
+- Do not introduce a separate Express backend at this stage.
+
+## 7. Documentation
+
+Create:
+
+1. `PROJECT_STRUCTURE.md` — Explain the complete folder structure.
+2. `ARCHITECTURE.md` — Explain the application architecture.
+3. `MODULES.md` — Document all planned business modules.
+4. `DEVELOPMENT_ROADMAP.md` — Define the recommended implementation order.
+
+## 8. Final Verification
+
+After creating the structure:
+
+- Verify all important folders and files.
+- Run `npm run build`.
+- Fix any errors caused by your changes.
+- Confirm the original Next.js application still works.
+- Report all created folders and files.
+- Explain the purpose of each major directory.
+
+IMPORTANT: This task is ONLY for project architecture and folder structure. Do not begin actual feature development until I approve the architecture.
